@@ -42,6 +42,7 @@ You only need that one download. On your first **Start**, the launcher downloads
 
 - **Incremental Updates on Start** — Pressing **Start** checks your selected branch (`main` or `Beta`) and downloads only missing or changed files, reusing verified files already on disk.
 - **Full Verification with Update** — If anything looks out of sync or damaged, **Update** re-verifies your installation and repairs what is missing or corrupted.
+- **Update Errors** — If a check or download fails, the launcher stays on the update screen. The diagnostic file is `updater-error.log` in the selected channel's data folder. If an older launcher keeps opening the previous version, download the current executable from the matching branch and replace the original file in the same folder.
 - **Clean Channel Separation** — **Wonderland** keeps its assets beside the executable, while **Miracle** stores beta data in a `beta/` subfolder. Switching channels updates and swaps the executable in place, cleaning up old runtime copies on restart.
 - **Portable Diagnostics** — Performance reports and crash traces (`map-load-latest.json`) are saved next to the executable (or beside the `.app` bundle on macOS).
 
